@@ -1,0 +1,24 @@
+# Virtual environments
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# IDE settings
+.vscode/
+.idea/
+
+# Environment variables
+.env
+
+# Recordings
+*.mp4
+*.avi
+*.mov
+
+# System files
+.DS_Store
+Thumbs.db
